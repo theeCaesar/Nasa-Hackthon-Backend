@@ -5,7 +5,7 @@ const mongoose = require("mongoose");
 const Publication = require("../models/publicationModel");
 
 // IMPORTANT: this must point to the file that exports *your* Gemini-based function.
-const openaiUtilPath = require.resolve("./openai");
+const openaiUtilPath = require.resolve("./ai.js");
 const { generateEmbedding } = require("./ai"); // uses GOOGLE_API_KEY
 
 dotenv.config({ path: path.join(__dirname, "..", "config.env") });
